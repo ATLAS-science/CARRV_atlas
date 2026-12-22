@@ -1,0 +1,127 @@
+# One row per programme item of CARRV. Read by tools/import_items.py.
+year	kind	title	people	source
+2017	session	Organizers		https://carrv.github.io/2017/
+2017	talk	Organizing committee	Arvind [organizer]#a/Arvind;Krste Asanovic [organizer]#a/KrsteAsanovic;Silviu Chiricescu [organizer]#151/7527;Yunsup Lee [organizer]#39/7588;Michael B. Taylor [organizer]#09/3568;Arun Thomas [organizer]#93/573	https://carrv.github.io/2017/
+2017	session	Programme		https://carrv.github.io/2017/
+2017	invited	Computer Architecture Research with RISC-V	Krste Asanovic#a/KrsteAsanovic	https://carrv.github.io/2017/
+2017	paper	Experiences Using the RISC-V Ecosystem to Design an Accelerator-Centric SoC in TSMC 16nm	Tutu Ajayi#204/4263;Khalid Al-Hawaj#207/1809;Aporva Amarnath#204/4396;Steve Dai#80/10397;Scott Davidson#55/6396-1;Paul Gao#;Gai Liu#149/3915;Anuj Rao#181/1834;Austin Rovinski#159/0076;Ningxiao Sun#161/3891;Christopher Torng#131/5123;Luis Vega#140/8247;Bandhav Veluri#218/2541;Shaolin Xie#178/3220;Chun Zhao#55/549;Ritchie Zhao#163/3629;Christopher Batten#20/4601;Ronald G. Dreslinski#83/1613;Rajesh K. Gupta#213/9138-1;Michael B. Taylor#09/3568;Zhiru Zhang#81/4227	https://carrv.github.io/2017/
+2017	paper	A Low Voltage RISC-V Heterogeneous System	Schuyler Eldridge#145/7549;Karthik Swaminathan#13/3711;Nandhini Chandramoorthy#29/11469;Alper Buyuktosunoglu#18/2863;Alec Roelke#185/5764;Xinfei Guo#145/9137;Vaibhav Verma#141/0589;Rajiv V. Joshi#42/5976;Mircea R. Stan#s/MirceaRStan;Pradip Bose#21/4612	https://carrv.github.io/2017/
+2017	paper	BOOMv2: an open-source out-of-order RISC-V core	Christopher Celio#20/9104;Pi-Feng Chiu#76/9256;Borivoje Nikolic#40/6998;David A. Patterson#p/DAPatterson;Krste Asanovic#a/KrsteAsanovic	https://carrv.github.io/2017/
+2017	paper	Diplomatic Design Patterns: A TileLink Case Study	Henry Cook#53/4687;Wesley W. Terpstra#73/1510;Yunsup Lee#39/7588	https://carrv.github.io/2017/
+2017	paper	HERO: Heterogeneous Embedded Research Platform for Exploring RISC-V Manycore Accelerators on FPGA	Andreas Kurth#197/0126;Pirmin Vogel#145/7552;Andrea Marongiu#58/5611;Alessandro Capotondi#132/6487;Luca Benini#b/LucaBenini	https://carrv.github.io/2017/
+2017	paper	GRVI Phalanx: A Massively Parallel RISC-V FPGA Accelerator Framework, and a 1680-core, 26 MB SRAM Parallel Processor Overlay on Xilinx UltraScale+ VU9P	Jan Gray#131/4860	https://carrv.github.io/2017/
+2017	paper	Taiga: A Configurable RISC-V soft-processor framework for Heterogeneous Computing Systems Research	Eric Matthews#81/9860;Lesley Shannon#42/1149	https://carrv.github.io/2017/
+2017	paper	A RISC V Extension for the Fresh Breeze Architecture	Jack B. Dennis#58/1580;Willie Y.-P. Lim#66/6370	https://carrv.github.io/2017/
+2017	paper	Simty: generalized SIMT execution on RISC-V	Caroline Collange#251/2068	https://carrv.github.io/2017/
+2017	paper	Building Hardware Components for Memory Protection of Applications on a Tiny Processor	Hyunyoung Oh#236/7050;Yongje Lee#72/6342;Junmo Park#;Myonghoon Yang#236/6937;Yunheung Paek#65/3751	https://carrv.github.io/2017/
+2017	paper	Labeled RISC-V: A New Perspective on Software-Defined Architecture	Zihao Yu#158/9996;Bowen Huang#159/0054;Jiuyue Ma#147/1425;Ninghui Sun#23/6324;Yungang Bao#08/6937	https://carrv.github.io/2017/
+2017	paper	RV-IOV: Tethering RISC-V Processors via Scalable I/O Virtualization	Luis Vega#140/8247;Michael B. Taylor#09/3568	https://carrv.github.io/2017/
+2017	paper	Evaluation of RISC-V RTL Designs with FPGA Simulation	Donggyu Kim#11/2242;Christopher Celio#20/9104;David Biancolin#158/8197;Jonathan Bachrach#92/2089;Krste Asanovic#a/KrsteAsanovic	https://carrv.github.io/2017/
+2017	paper	Full-System Simulation of Java Workloads With RISC-V and the Jikes Research Virtual Machine	Martin Maas#06/6147-1;Krste Asanovic#a/KrsteAsanovic;John Kubiatowicz#k/JohnKubiatowicz	https://carrv.github.io/2017/
+2017	paper	rv8: a high performance RISC-V to x86 binary translator	Michael Clark#66/1657;Bruce Hoult#	https://carrv.github.io/2017/
+2017	paper	RISC5: Implementing the RISC-V ISA in gem5	Alec Roelke#185/5764;Mircea R. Stan#s/MirceaRStan	https://carrv.github.io/2017/
+2018	session	Organizers		https://carrv.github.io/2018/
+2018	talk	Organizing committee	Arvind [organizer]#a/Arvind;Krste Asanovic [organizer]#a/KrsteAsanovic;Silviu Chiricescu [organizer]#151/7527;Yunsup Lee [organizer]#39/7588;Michael B. Taylor [organizer]#09/3568;Arun Thomas [organizer]#93/573	https://carrv.github.io/2018/
+2018	session	Programme		https://carrv.github.io/2018/
+2018	paper	Chiffre: A Configurable Hardware Fault Injection Framework for RISC-V Systems	Schuyler Eldridge#145/7549;Alper Buyuktosunoglu#18/2863;Pradip Bose#21/4612	https://carrv.github.io/2018/
+2018	paper	Flexible Timing Simulation of RISC-V Processors with Sniper	Neethu Bal Mallya#161/3272;Cecilia González-Alvarez#65/3598;Trevor E. Carlson#37/10441	https://carrv.github.io/2018/
+2018	paper	Implementation of Direct Segments on a RISC-V Processor	Nikhita Kunati#332/2094;Michael M. Swift#s/MichaelMSwift	https://carrv.github.io/2018/
+2018	paper	A Formally Verified Cryptographic Extension to a RISC-V Processor	Joseph R. Kiniry#k/JosephKiniry;Daniel M. Zimmerman#z/DMZimmerman;Robert Dockins#60/750;Rishiyur S. Nikhil#91/346	https://carrv.github.io/2018/
+2018	paper	Designing Digital Signal Processors with RocketChip	Paul Rigge#116/2968;Borivoje Nikolic#40/6998	https://carrv.github.io/2018/
+2018	paper	Automating the Area-Delay Trade-off Problem	Haven Skinner#;Rafael Trapani Possignolo#57/10596;Jose Renau#81/6097	https://carrv.github.io/2018/
+2018	paper	Debugging RISC-V Processors with FPGA-Accelerated RTL Simulation in the FPGA Cloud	Donggyu Kim#11/2242;Christopher Celio#20/9104;Sagar Karandikar#145/2275;David Biancolin#158/8197;Jonathan Bachrach#92/2089;Krste Asanovic#a/KrsteAsanovic	https://carrv.github.io/2018/
+2018	paper	Simulating Multi-Core RISC-V Systems in gem5	Tuan Ta#122/4949;Lin Cheng#;Christopher Batten#20/4601	https://carrv.github.io/2018/
+2019	session	Organizers		https://carrv.github.io/2019/
+2019	talk	Organizing committee	Krste Asanovic [organizer]#a/KrsteAsanovic;Trevor E. Carlson [organizer]#37/10441;Silviu Chiricescu [organizer]#151/7527;Arun Thomas [organizer]#93/573	https://carrv.github.io/2019/
+2019	session	Programme		https://carrv.github.io/2019/
+2019	paper	OpenPiton+Ariane: The First SMP Linux-booting RISC-V System Scaling from One to Many Cores	Jonathan Balkind#157/2812;Michael Schaffner#19/9485;Katie Lim#217/0666;Florian Zaruba#236/2799;Fei Gao#16/722-16;Jinzheng Tu#;David Wentzlaff#49/4239;Luca Benini#b/LucaBenini	https://carrv.github.io/2019/
+2019	paper	Replicating and Mitigating Spectre Attacks on a Open Source RISC-V Microarchitecture	Abraham Gonzalez#271/3378;Ben Korpan#304/7572;Jerry Zhao#08/5182;Ed Younis#296/0316;Krste Asanovic#a/KrsteAsanovic	https://carrv.github.io/2019/
+2019	paper	Finger Finder: A Low-Energy Peak Detection Accelerator for Capacitive Touch Controllers	Kai Kristian Amundsen#;Gaute Myklebust#78/3654;Per Gunnar Kjeldsberg#04/5892;Magnus Jahre#88/2818	https://carrv.github.io/2019/
+2019	paper	Vortex RISC-V GPGPU system: Extending the ISA, Synthesizing the Microarchitecture, and Modeling the Software Stack	Fares Elsabbagh#259/2349;Bahar Asgari#193/7332;Hyesoon Kim#87/5743;Sudhakar Yalamanchili#14/5230	https://carrv.github.io/2019/
+2019	paper	Variable Precision Floating-Point RISC-V Coprocessor Evaluation using Lightweight Software and Compiler Support	Tiago T. Jost#190/5124;Andrea Bocco#251/2618;Yves Durand#27/5990;Christian Fabre#89/4740;Florent de Dinechin#74/1204;Albert Cohen#81/858-1	https://carrv.github.io/2019/
+2019	paper	IEEE Floating-Point Extensions for Containing Error in the RISC-V Architecture	Alexander Underwood#245/6335;Tuan Nguyen#;James E. Stine#23/1649	https://carrv.github.io/2019/
+2019	invited	Federation: An Open-Source Chip Design Workflow	Henry Cook#53/4687;Yunsup Lee#39/7588	https://carrv.github.io/2019/
+2019	paper	Using FireSim to Enable Agile End-to-End RISC-V Computer Architecture Research	Sagar Karandikar#145/2275;David Biancolin#158/8197;Alon Amid#218/5800;Nathan Pemberton#223/7706;Albert J. Ou#196/3874;Randy H. Katz#k/RandyHKatz;Borivoje Nikolic#40/6998;Jonathan Bachrach#92/2089;Krste Asanovic#a/KrsteAsanovic	https://carrv.github.io/2019/
+2019	paper	Fast TLB Simulation for RISC-V Systems	Xuan Guo#82/2905;Robert D. Mullins#31/789	https://carrv.github.io/2019/
+2019	paper	Towards Deep Learning using TensorFlow Lite on RISC-V	Marcia Sahaya Louis#;Zahra Azad#200/0809;Leila Delshadtehrani#171/6802;Suyog Gupta#151/6625;Pete Warden#177/8967;Vijay Janapa Reddi#88/2610;Ajay Joshi#23/3290	https://carrv.github.io/2019/
+2019	paper	Nested-Parallelism PageRank on RISC-V Vector Multi-Processors	Alon Amid#218/5800;Albert J. Ou#196/3874;Krste Asanovic#a/KrsteAsanovic;Borivoje Nikolic#40/6998	https://carrv.github.io/2019/
+2020	session	Organizers		https://carrv.github.io/2020/
+2020	talk	Organizing committee	Krste Asanovic [organizer]#a/KrsteAsanovic;Yungang Bao [organizer]#08/6937;Luca Benini [organizer]#b/LucaBenini;Alex Bradbury [organizer]#138/2593;Trevor E. Carlson [organizer]#37/10441;Silviu Chiricescu [organizer]#151/7527;G. S. Madhusudan [organizer]#145/7334;Robert D. Mullins [organizer]#31/789;Arun Thomas [organizer]#93/573	https://carrv.github.io/2020/
+2020	session	Programme		https://carrv.github.io/2020/
+2020	invited	CHERI-RISC-V: A Full Stack Solution Mitigating Spatial and Temporal Memory Vulnerabilities	Simon W. Moore#m/SimonWMoore	https://carrv.github.io/2020/
+2020	paper	TEE Boot Procedure with Crypto-accelerators in RISC-V Processors	Ckristian Duran#191/7585;Trong-Thuc Hoang#166/7144;Akira Tsukamoto#92/5210;Kuniyasu Suzaki#22/2784;Cong-Kha Pham#42/5960	https://carrv.github.io/2020/
+2020	paper	Experiment on Replication of Side Channel Attack via Cache of RISC-V Berkeley Out-of-order Machine (BOOM) Implemented on FPGA	Anh-Tien Le#285/4551;Ba-Anh Dao#285/4490;Kuniyasu Suzaki#22/2784;Cong-Kha Pham#42/5960	https://carrv.github.io/2020/
+2020	paper	Automatic Code Generation for Rocket Chip RoCC Accelerators	Pengcheng Xu#65/4669-5;Yun Liang#83/2265	https://carrv.github.io/2020/
+2020	paper	Efficient Multiple-ISA Embedded Processor Core Design Based on RISC-V	Yuanhu Cheng#335/1693;Libo Huang#48/4863-2;Yijun Cui#160/0820;Sheng Ma#70/972;Yongwen Wang#64/3980;Bincai Sui#	https://carrv.github.io/2020/
+2020	paper	PERC: Posit Enhanced Rocket Chip	Arunkumar M. V#;Sai Ganesh Bhairathi#;Harshal G. Hayatnagarkar#155/5545	https://carrv.github.io/2020/
+2020	paper	Accelerate Cycle-Level Full-System Simulation of Multi-Core RISC-V Systems with Binary Translation	Xuan Guo#82/2905;Robert D. Mullins#31/789	https://carrv.github.io/2020/
+2020	paper	A RISC-V SystemC-TLM simulator	Màrius Montón#17/6579	https://carrv.github.io/2020/
+2020	paper	Enabling Hardware Randomization Across the Cache Hierarchy in Linux-Class Processors	Max Doblas#280/2410;Ioannis-Vatistas Kostalabros#;Miquel Moretó#80/1904;Carles Hernández#77/7434	https://carrv.github.io/2020/
+2020	paper	Recommendations for a Radically Secure ISA	Mathieu Escouteloup#251/9230;Jacques Fournier#78/3771;Jean-Louis Lanet#l/JeanLouisLanet;Ronan Lashermes#119/1192	https://carrv.github.io/2020/
+2020	paper	Prevention of Microarchitectural Covert Channels on an Open-Source 64-bit RISC-V Core	Nils Wistoff#264/5417;Moritz Schneider#155/4732-1;Frank K. Gürkaynak#28/6272;Luca Benini#b/LucaBenini;Gernot Heiser#h/GernotHeiser	https://carrv.github.io/2020/
+2020	paper	Enabling Virtual Memory Research on RISC-V with a Configurable TLB Hierarchy for the Rocket Chip Generator	Nikolaos Charalampos Papadopoulos#274/7247;Vasileios Karakostas#41/9693;Konstantinos Nikas#71/7432;Nectarios Koziris#24/4627;Dionisios N. Pnevmatikatos#04/3696	https://carrv.github.io/2020/
+2020	paper	HW/SW Approaches for RISC-V Code Size Reduction	Matteo Perotti#296/0825;Pasquale Davide Schiavone#185/0686;Giuseppe Tagliavini#08/9927;Davide Rossi#43/2815-1;Tariq Kurd#;Mark Hill (Huawei)#;Liu Yingying#412/2877;Luca Benini#b/LucaBenini	https://carrv.github.io/2020/
+2020	paper	Software-Based Off-Chip Memory Protection for RISC-V Trusted Execution Environments	Gui Andrade#;Dayeol Lee#223/7759;David Kohlbrenner#131/5093;Krste Asanovic#a/KrsteAsanovic;Dawn Song#s/DXSong	https://carrv.github.io/2020/
+2020	paper	Ariane + NVDLA: Seamless Third-Party IP Integration with ESP	Davide Giri#158/0860;Kuan-Lin Chiu#09/7869;Guy Eichler#296/3941;Paolo Mantovani#18/5802;Nandhini Chandramoorthy#29/11469;Luca P. Carloni#68/2644	https://carrv.github.io/2020/
+2020	paper	SonicBOOM: The 3rd Generation Berkeley Out-of-Order Machine	Jerry Zhao#08/5182;Ben Korpan#304/7572;Abraham Gonzalez#271/3378;Krste Asanovic#a/KrsteAsanovic	https://carrv.github.io/2020/
+2021	session	Organizers		https://carrv.github.io/2021/
+2021	talk	Organizing committee	Krste Asanovic [organizer]#a/KrsteAsanovic;Yungang Bao [organizer]#08/6937;Hyesoon Kim [organizer]#87/5743;Alex Bradbury [organizer]#138/2593;Trevor E. Carlson [organizer]#37/10441;Silviu Chiricescu [organizer]#151/7527;G. S. Madhusudan [organizer]#145/7334;Robert D. Mullins [organizer]#31/789;Arun Thomas [organizer]#93/573	https://carrv.github.io/2021/
+2021	session	Programme		https://carrv.github.io/2021/
+2021	paper	RISKA: Towards an Open-source RISC-V based Domain-specific System-on-Chip for SKA Data Processing	Arunkumar M. V#;Harshal G. Hayatnagarkar#155/5545	https://carrv.github.io/2021/
+2021	paper	NeuralScale: A RISC-V Based Neural Processor Boosting AI Inference in Clouds	Rongkai Zhan#;Xiaobo Fan#64/4044	https://carrv.github.io/2021/
+2021	paper	RISC-V Dataflow Extension	Martin Cowley#322/0226;Lina Sawalha#06/10492	https://carrv.github.io/2021/
+2021	paper	Versatile RISC-V ISA Galois Field arithmetic extension for cryptography and error-correction codes	Yao-Ming Kuo#52/5528;Francisco García-Herrero#14/10935;Juan Antonio Maestro#77/164	https://carrv.github.io/2021/
+2021	paper	Performance Counter Design Variation in Rocket Chip via Feature-Oriented Programming	Justin Deters#193/6743;Ron K. Cytron#c/RCytron	https://carrv.github.io/2021/
+2021	paper	Supporting RISC-V Performance Counters through Performance analysis tools for Linux (Perf)	João Mário Domingos#298/8620;Pedro Tomás#81/5137;Leonel Sousa#s/LeonelSousa	https://carrv.github.io/2021/
+2021	paper	Towards Accurate Performance Modeling of RISC-V Designs	Odysseas Chatzopoulos#295/8586;George-Marios Fragkoulis#295/9037;George Papadimitriou#54/2215-1;Dimitris Gizopoulos#79/1691	https://carrv.github.io/2021/
+2021	paper	From Swift to Mighty: A Cost-Benefit Analysis of Ibex and CV32E40P Regarding Application Performance, Power and Area	Noam Gallmann#;Pirmin Vogel#145/7552;Pasquale Davide Schiavone#185/0686;Luca Benini#b/LucaBenini	https://carrv.github.io/2021/
+2021	paper	Introducing Fast and Secure Deterministic Stash Free Write Only Oblivious RAMs for Demand Paging in Keystone	Mriganka Shekhar Chakravarty#295/8949;Biswabandan Panda#118/8964	https://carrv.github.io/2021/
+2021	paper	Developing a Test Suite for Transient-Execution Attacks on RISC-V and CHERI-RISC-V	Franz A. Fuchs#364/7495;Jonathan Woodruff#136/3901;Simon W. Moore#m/SimonWMoore;Peter G. Neumann#n/PeterGNeumann;Robert N. M. Watson#70/2118	https://carrv.github.io/2021/
+2021	paper	Secure Speculative Execution via RISC-V Open Hardware Design	Majid Sabbagh#159/9474;Yunsi Fei#67/5667;David R. Kaeli#k/DavidRKaeli	https://carrv.github.io/2021/
+2021	paper	Cryptography Acceleration in a RISC-V GPGPU	Austin Adams#37/7952;Pulkit Gupta#80/9647;Blaise Tine#207/5373;Hyesoon Kim#87/5743	https://carrv.github.io/2021/
+2021	paper	Supporting RISC-V Full System Simulation in gem5	Peter Yuen Ho Hin#;Xiongfei Liao#15/5037;Jin Cui#;Andrea Mondelli#162/5147;Thannirmalai Muthukaruppan Somu#;Naxin Zhang#161/0211	https://carrv.github.io/2021/
+2021	paper	Leveraging RISC-V to build an open-source (hardware) OS framework for reconfigurable IoT devices	Miguel Silva#08/1230;Tiago Gomes#128/0790;Sandro Pinto#170/0331	https://carrv.github.io/2021/
+2021	paper	A Flexible Uncore Infrastructure for RISC-V Core Development	Michael Jungmair#265/9611;Tobias Schmidt#;Alexis Engelke#202/6618;Armin Ettenhofer#358/5931;Felix Krayer#407/6133;Jonas Lauer#424/5165;Malte von Ehren#;Martin Schulz#07/6559	https://carrv.github.io/2021/
+2021	paper	rtlv: push-button verification of software on hardware	Noah Moroze#327/2167;Anish Athalye#203/8790;M. Frans Kaashoek#k/MFransKaashoek;Nickolai Zeldovich#99/5780	https://carrv.github.io/2021/
+2021	paper	Extending the RISC-V ISA for exploring advanced reconfigurable SIMD instructions	Philippos Papaphilippou#222/1926;Paul H. J. Kelly#60/732;Wayne Luk#l/WayneLuk	https://carrv.github.io/2021/
+2021	paper	Supporting CUDA for an extended RISC-V GPU architecture	Ruobing Han#236/4877;Blaise Tine#207/5373;Jaewon Lee#41/2370;Jaewoong Sim#25/10955;Hyesoon Kim#87/5743	https://carrv.github.io/2021/
+2021	paper	Arrow: A RISC-V Vector Accelerator for Machine Learning Inference	Imad Al Assir#297/4480;Mohamad El Iskandarani#297/5057;Hadi Rayan Al Sandid#297/4311;Mazen A. R. Saghir#07/6882	https://carrv.github.io/2021/
+2021	paper	Bringing OpenCL to Commodity RISC-V CPUs	Blaise Tine#207/5373;Seyong Lee#43/1488;Jeffrey S. Vetter#13/5280;Hyesoon Kim#87/5743	https://carrv.github.io/2021/
+2021	paper	RISC-V Microarchitecture Simulation State Enumeration	Griffin Knipe#;Derek Rodriguez#137/4083;Yunsi Fei#67/5667;David R. Kaeli#k/DavidRKaeli	https://carrv.github.io/2021/
+2021	paper	Enabling Design Space Exploration for RISC-V Secure Compute Environments	Ayaz Akram#190/5161;Venkatesh Akella#a/VenkateshAkella;Sean Peisert#40/4938;Jason Lowe-Power#138/4166	https://carrv.github.io/2021/
+2021	paper	ERTOS: Enclaves in Real-Time Operating Systems	Alexander Thomas#25/5601;Stephan Kaminsky#;Dayeol Lee#223/7759;Dawn Song#s/DXSong;Krste Asanovic#a/KrsteAsanovic	https://carrv.github.io/2021/
+2022	session	Organizers		https://carrv.github.io/2022/
+2022	talk	Organizing committee	Krste Asanovic [organizer]#a/KrsteAsanovic;Yungang Bao [organizer]#08/6937;Hyesoon Kim [organizer]#87/5743;Alex Bradbury [organizer]#138/2593;Trevor E. Carlson [organizer]#37/10441;Silviu Chiricescu [organizer]#151/7527;G. S. Madhusudan [organizer]#145/7334;Robert D. Mullins [organizer]#31/789;Arun Thomas [organizer]#93/573	https://carrv.github.io/2022/
+2022	session	Programme		https://carrv.github.io/2022/
+2022	paper	Architecture and RISC-V ISA Extension Supporting Asynchronous and Flexible Parallel Far Memory Access	Songyue Wang#340/4537;Luming Wang#40/10753;Tianyue Lu#125/2112;Mingyu Chen#62/5558	https://carrv.github.io/2022/
+2022	paper	The Case for Using Guix to Enable Reproducible RISC-V Software & Hardware	Christopher Batten#20/4601;Pjotr Prins#01/8712;Efraim Flashner#;Arun Isaac#357/1667;Jan van Nieuwenhuizen#;Ekaitz Zarraga#;Tuan Ta#122/4949;Austin Rovinski#159/0076;Erik Garrison#98/9718	https://carrv.github.io/2022/
+2022	paper	Automating Generation and Maintenance of a High-Quality Architectural Test Suite for RISC-V	S. Pawan Kumar#;Shrreya Singh#;Neel Gala#141/0587;Allen Baum#85/11231	https://carrv.github.io/2022/
+2022	paper	Enabling Heterogeneous, Multicore SoC Research with RISC-V and ESP	Joseph Zuckerman#274/0943;Paolo Mantovani#18/5802;Davide Giri#158/0860;Luca P. Carloni#68/2644	https://carrv.github.io/2022/
+2022	paper	Open-Source RISC-V Linux-Compatible NVMM Emulator	Yu Omori#251/1340;Keiji Kimura#98/3672	https://carrv.github.io/2022/
+2022	invited	Hardware Support for Managed Languages: An Old Idea Whose Time Has Finally Come?	Martin Maas#06/6147-1	https://carrv.github.io/2022/
+2022	paper	AOS-RISC-V: Towards Always-On Heap Memory Safety	Yonghae Kim#237/0166;Anurag Kar#348/9047;Siddant Singh#;Ammar A. Ratnani#;Jaekyu Lee#02/7555;Hyesoon Kim#87/5743	https://carrv.github.io/2022/
+2022	paper	Protection and Relocation Extension for RISC-V	Maja Malenko#197/5046;Leandro Batista Ribeiro#188/1683;Marcel Baunach#06/1585	https://carrv.github.io/2022/
+2022	paper	HYDRA: A Multi-core RISC-V with Cryptographically Useful Modes of Operation	Ben Marshall#220/1172;Dan Page#p/DanPage;Thinh Hung Pham#227/2189;Max Whale#	https://carrv.github.io/2022/
+2022	paper	RISC-V Instruction Set Extension for Graph Applications	Mehmetali Semi Yenimol#328/4055;Gülce Pulat#328/4541;Ozcan Ozturk#89/1795-1	https://carrv.github.io/2022/
+2022	paper	Shared Vector Register of RISC-V for the Future Hardware Acceleration	Tomoaki Tanaka#63/2898;Ryosuke Higashi#196/7976;Hidetaro Tanaka#334/5314;Takefumi Miyoshi#12/3894;Yasunori Osana#16/41;Jubee Tada#118/1802;Kiyofumi Tanaka#83/4136;Hironori Nakajo#97/6826	https://carrv.github.io/2022/
+2022	paper	Implementing Hardware Extensions for Multicore RISC-V GPUs	Blaise Tine#207/5373;Hyesoon Kim#87/5743	https://carrv.github.io/2022/
+2023	session	Programme		https://carrv.github.io/2023/
+2023	paper	Feature-Oriented Cache Designs	Justin Deters#193/6743;Ron K. Cytron#c/RCytron	https://carrv.github.io/2023/
+2023	talk	Design and Implementation of the Labeled RISC-V Architecture	Yungang Bao#08/6937	https://carrv.github.io/2023/
+2023	paper	Minimizing the Energy Usage of Tiny RISC-V Cores	Asbjørn Djupdal#82/4192;Magnus Själander#53/1727;Magnus Jahre#88/2818;Snorre Aunet#67/6132	https://carrv.github.io/2023/
+2023	paper	Cache Coherent Framework for RISC-V Many-core Systems	Zexin Fu#346/8323;Mingzi Wang#385/0606;Yihai Zhang#01/7826;Zhangxi Tan#39/5437	https://carrv.github.io/2023/
+2023	talk	The Double-Edged Sword: Uncovering Security Implications of Performance Optimization in TEE Design	Mengyuan Li#157/4437-4	https://carrv.github.io/2023/
+2023	paper	RGen: A Tool for Generating RISC-V Compiler, Simulator, and Application Support	Derek Zijie Tu#;Zhangxi Tan#39/5437	https://carrv.github.io/2023/
+2023	talk	Instruction-Level Power Side-Channel Leakage Evaluation of Soft-Core CPUs on Shared FPGAs	Ognjen Glamocanin#259/3909	https://carrv.github.io/2023/
+2023	paper	QEMU-CAS: A Full-System Cycle-Accurate Simulation Framework based on QEMU	Ye Cao#;Zhixuan Xu#274/2061;Zhangxi Tan#39/5437	https://carrv.github.io/2023/
+2023	talk	Bringing Symbolic Execution to the Security Verification of Hardware Designs	Kaki Ryan#344/5738	https://carrv.github.io/2023/
+2023	paper	A Genetic Algorithm for a Spectre Attack Agnostic to Branch Predictors	Dorian Bourgeoisat#423/1844;Laurent Sauvage#46/6459	https://carrv.github.io/2023/
+2023	talk	Uncovering Transmitter Instructions on the RISC-V CVA6 Processor	Caroline Trippel#162/9999	https://carrv.github.io/2023/
+2023	panel	Implications for the Design and Validation of Secure Systems	Mengyuan Li [panelist]#157/4437-4;Caroline Trippel [panelist]#162/9999;Mengjia Yan [panelist]#137/0590	https://carrv.github.io/2023/
+2024	session	Programme		https://carrv.github.io/2024/
+2024	invited	Pre-silicon Side-channel Leakage Assessment Across the Hardware/Software Boundary	Patrick Schaumont#39/1269	https://carrv.github.io/2024/
+2024	paper	GPGPU Pipeline Visualization for RISC-V SIMT Architecture	Yu-Yu Hsiao#409/9791;Liang-Chou Chen#409/9397;Chung-Ho Chen#28/5335	https://carrv.github.io/2024/
+2024	paper	Advancing Cloud Computing Capabilities on gem5 by Implementing the RISC-V Hypervisor Extension	George-Marios Fragkoulis#295/9037;Nikos Karystinos#379/4300;George Papadimitriou#54/2215-1;Dimitris Gizopoulos#79/1691	https://carrv.github.io/2024/
+2024	invited	Hardware Fuzzing: What? Why? How?	Jeyavijayan Rajendran#79/9006	https://carrv.github.io/2024/
+2024	paper	Virgo: Cluster-level Matrix Unit Integration in GPUs for Scalability and Energy Efficiency	Hansung Kim#44/4871-4;Ruohan Yan#341/1263;Joshua You#386/2400;Tieliang Vamber#;Yakun Sophia Shao#133/9941	https://carrv.github.io/2024/
+2024	paper	Extending RISC-V Keystone to Include Efficient Secure Memory	Tamara Lehman#191/7792;Zach Moolman#408/3381	https://carrv.github.io/2024/
