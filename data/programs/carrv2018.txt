@@ -1,0 +1,14 @@
+# CARRV 2018 (2nd CARRV), held with ISCA 2018
+# source: https://carrv.github.io/2018/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Arvind {Arvind Dblpaxarvind} [organizer]; Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic} [organizer]; Silviu Chiricescu {Silviu Chiricescu Dblpbfbxhfch} [organizer]; Yunsup Lee {Yunsup Lee Dblpdjxhfii} [organizer]; Michael B. Taylor {Michael B. Taylor Dblpajxdfgi} [organizer]; Arun Thomas {Arun Thomas Dblpjdxfhd} [organizer]
+@session Programme | 
+Chiffre: A Configurable Hardware Fault Injection Framework for RISC-V Systems | Schuyler Eldridge {Schuyler Eldridge Dblpbefxhfej}; Alper Buyuktosunoglu {Alper Buyuktosunoglu Dblpbixcigd}; Pradip Bose {Pradip Bose Dblpcbxegbc}
+Flexible Timing Simulation of RISC-V Processors with Sniper | Neethu Bal Mallya {Neethu Bal Mallya Dblpbgbxdchc}; Cecilia González-Alvarez {Cecilia González-Alvarez Dblpgfxdfji}; Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb}
+Implementation of Direct Segments on a RISC-V Processor | Nikhita Kunati {Nikhita Kunati Dblpddcxcaje}; Michael M. Swift {Michael M. Swift Dblpsxmichaelmswift}
+A Formally Verified Cryptographic Extension to a RISC-V Processor | Joseph R. Kiniry {Joseph R. Kiniry Dblpkxjosephkiniry}; Daniel M. Zimmerman {Daniel M. Zimmerman Dblpzxdmzimmerman}; Robert Dockins {Robert Dockins Dblpgaxhfa}; Rishiyur S. Nikhil {Rishiyur S. Nikhil Dblpjbxdeg}
+Designing Digital Signal Processors with RocketChip | Paul Rigge {Paul Rigge Dblpbbgxcjgi}; Borivoje Nikolic {Borivoje Nikolic Dblpeaxgjji}
+Automating the Area-Delay Trade-off Problem | Haven Skinner; Rafael Trapani Possignolo {Rafael Trapani Possignolo Dblpfhxbafjg}; Jose Renau {Jose Renau Dblpibxgajh}
+Debugging RISC-V Processors with FPGA-Accelerated RTL Simulation in the FPGA Cloud | Donggyu Kim {Donggyu Kim Dblpbbxccec}; Christopher Celio {Christopher Celio Dblpcaxjbae}; Sagar Karandikar {Sagar Karandikar Dblpbefxcchf}; David Biancolin {David Biancolin Dblpbfixibjh}; Jonathan Bachrach {Jonathan Bachrach Dblpjcxcaij}; Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic}
+Simulating Multi-Core RISC-V Systems in gem5 | Tuan Ta {Tuan Ta Dblpbccxejej}; Lin Cheng; Christopher Batten {Christopher Batten Dblpcaxegab}

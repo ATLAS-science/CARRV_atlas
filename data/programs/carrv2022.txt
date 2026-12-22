@@ -1,0 +1,18 @@
+# CARRV 2022 (6th CARRV), held with ISCA 2022
+# source: https://carrv.github.io/2022/ (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Krste Asanovic {Krste Asanovic Dblpaxkrsteasanovic} [organizer]; Yungang Bao {Yungang Bao Dblpaixgjdh} [organizer]; Hyesoon Kim {Hyesoon Kim Dblpihxfhed} [organizer]; Alex Bradbury {Alex Bradbury Dblpbdixcfjd} [organizer]; Trevor E. Carlson {Trevor E. Carlson Dblpdhxbaeeb} [organizer]; Silviu Chiricescu {Silviu Chiricescu Dblpbfbxhfch} [organizer]; G. S. Madhusudan {G. S. Madhusudan Dblpbefxhdde} [organizer]; Robert D. Mullins {Robert D. Mullins Dblpdbxhij} [organizer]; Arun Thomas {Arun Thomas Dblpjdxfhd} [organizer]
+@session Programme | 
+Architecture and RISC-V ISA Extension Supporting Asynchronous and Flexible Parallel Far Memory Access | Songyue Wang {Songyue Wang Dblpdeaxefdh}; Luming Wang {Luming Wang Dblpeaxbahfd}; Tianyue Lu {Tianyue Lu Dblpbcfxcbbc}; Mingyu Chen {Mingyu Chen Dblpgcxfffi}
+The Case for Using Guix to Enable Reproducible RISC-V Software & Hardware | Christopher Batten {Christopher Batten Dblpcaxegab}; Pjotr Prins {Pjotr Prins Dblpabxihbc}; Efraim Flashner; Arun Isaac {Arun Isaac Dblpdfhxbggh}; Jan van Nieuwenhuizen; Ekaitz Zarraga; Tuan Ta {Tuan Ta Dblpbccxejej}; Austin Rovinski {Austin Rovinski Dblpbfjxaahg}; Erik Garrison {Erik Garrison Dblpjixjhbi}
+Automating Generation and Maintenance of a High-Quality Architectural Test Suite for RISC-V | S. Pawan Kumar; Shrreya Singh; Neel Gala {Neel Gala Dblpbebxafih}; Allen Baum {Allen Baum Dblpifxbbcdb}
+Enabling Heterogeneous, Multicore SoC Research with RISC-V and ESP | Joseph Zuckerman {Joseph Zuckerman Dblpchexajed}; Paolo Mantovani {Paolo Mantovani Dblpbixfiac}; Davide Giri {Davide Giri Dblpbfixaiga}; Luca P. Carloni {Luca P. Carloni Dblpgixcgee}
+Open-Source RISC-V Linux-Compatible NVMM Emulator | Yu Omori {Yu Omori Dblpcfbxbdea}; Keiji Kimura {Keiji Kimura Dblpjixdghc}
+@invited Hardware Support for Managed Languages: An Old Idea Whose Time Has Finally Come? | Martin Maas {Martin Maas Dblpagxgbehyb}
+AOS-RISC-V: Towards Always-On Heap Memory Safety | Yonghae Kim {Yonghae Kim Dblpcdhxabgg}; Anurag Kar {Anurag Kar Dblpdeixjaeh}; Siddant Singh; Ammar A. Ratnani; Jaekyu Lee {Jaekyu Lee Dblpacxhfff}; Hyesoon Kim {Hyesoon Kim Dblpihxfhed}
+Protection and Relocation Extension for RISC-V | Maja Malenko {Maja Malenko Dblpbjhxfaeg}; Leandro Batista Ribeiro {Leandro Batista Ribeiro Dblpbiixbgid}; Marcel Baunach {Marcel Baunach Dblpagxbfif}
+HYDRA: A Multi-core RISC-V with Cryptographically Useful Modes of Operation | Ben Marshall {Ben Marshall Dblpccaxbbhc}; Dan Page {Dan Page Dblppxdanpage}; Thinh Hung Pham {Thinh Hung Pham Dblpcchxcbij}; Max Whale
+RISC-V Instruction Set Extension for Graph Applications | Mehmetali Semi Yenimol {Mehmetali Semi Yenimol Dblpdcixeaff}; Gülce Pulat {Gülce Pulat Dblpdcixefeb}; Ozcan Ozturk {Ozcan Ozturk Dblpijxbhjfyb}
+Shared Vector Register of RISC-V for the Future Hardware Acceleration | Tomoaki Tanaka {Tomoaki Tanaka Dblpgdxciji}; Ryosuke Higashi {Ryosuke Higashi Dblpbjgxhjhg}; Hidetaro Tanaka {Hidetaro Tanaka Dblpddexfdbe}; Takefumi Miyoshi {Takefumi Miyoshi Dblpbcxdije}; Yasunori Osana {Yasunori Osana Dblpbgxeb}; Jubee Tada {Jubee Tada Dblpbbixbiac}; Kiyofumi Tanaka {Kiyofumi Tanaka Dblpidxebdg}; Hironori Nakajo {Hironori Nakajo Dblpjhxgicg}
+Implementing Hardware Extensions for Multicore RISC-V GPUs | Blaise Tine {Blaise Tine Dblpcahxfdhd}; Hyesoon Kim {Hyesoon Kim Dblpihxfhed}

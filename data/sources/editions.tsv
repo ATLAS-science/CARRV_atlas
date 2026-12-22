@@ -1,0 +1,10 @@
+# One row per edition of CARRV. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2017	1	micro	October 14, 2017	Cambridge, MA, USA	https://carrv.github.io/2017/
+2	2018	2	isca	June 2, 2018	Los Angeles, CA, USA	https://carrv.github.io/2018/
+3	2019	3	isca	June 22, 2019	Phoenix, AZ, USA	https://carrv.github.io/2019/
+4	2020	4	isca	May 29, 2020	online	https://carrv.github.io/2020/
+5	2021	5	isca	June 17, 2021	online	https://carrv.github.io/2021/
+6	2022	6	isca	June 19, 2022	New York, NY, USA	https://carrv.github.io/2022/
+7	2023	7	isca	June 17, 2023	Orlando, FL, USA	https://carrv.github.io/2023/
+8	2024	8	micro	November 3, 2024	Austin, TX, USA	https://carrv.github.io/2024/
